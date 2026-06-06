@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAJU CHESS - Makassar Junior Chess Club</title>
+  <meta name="description" content="Website profil dan sistem ranking internal atlet junior MAJU CHESS, Makassar Junior Chess Club.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="MAJU CHESS">
+        <span class="brand-mark">♟</span>
+        <span>MAJU CHESS</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#program">Program</a>
+        <a href="#ranking">Ranking</a>
+        <a href="#atlet">Atlet</a>
+        <a href="#game">Game</a>
+        <a href="#rating-system">Rating System</a>
+        <a href="#jadwal">Jadwal</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+        <a href="#admin">Admin</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-band">
+      <div class="hero-board" aria-hidden="true">
+        <span>♜</span>
+        <span>♞</span>
+        <span>♝</span>
+        <span>♛</span>
+        <span>♚</span>
+        <span>♙</span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Makassar Junior Chess Club</p>
+          <h1>MAJU CHESS</h1>
+          <h2>Makassar Junior Chess Club</h2>
+          <p class="tagline">Melatih Pikiran. Membangun Karakter. Mencetak Prestasi.</p>
+          <p class="hero-text">
+            MAJU CHESS adalah klub pembinaan atlet catur junior di Makassar yang berfokus pada latihan terarah,
+            sportivitas, disiplin berpikir, dan perkembangan rating internal atlet.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#ranking">Lihat Ranking</a>
+            <a class="btn btn-outline" href="https://wa.me/6281142211188?text=Halo%20MAJU%20CHESS%2C%20saya%20ingin%20mendaftar%20atau%20bertanya%20tentang%20klub%20catur%20junior." target="_blank" rel="noopener">Daftar via WhatsApp</a>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Statistik klub">
+          <div class="panel-title">
+            <span>♟</span>
+            <strong>Statistik Internal</strong>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span>Total Atlet</span>
+              <strong id="statTotalPlayers">0</strong>
+            </div>
+            <div class="stat-card">
+              <span>Total Pertandingan</span>
+              <strong id="statTotalMatches">0</strong>
+            </div>
+            <div class="stat-card">
+              <span>Rating Tertinggi</span>
+              <strong id="statHighestRating">0</strong>
+            </div>
+            <div class="stat-card">
+              <span>Pemain Paling Aktif</span>
+              <strong id="statMostActive">-</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Tentang Klub</p>
+          <h2>Tentang MAJU CHESS</h2>
+          <p>
+            MAJU CHESS adalah wadah pembinaan atlet catur junior di Makassar. Klub ini hadir untuk membantu anak-anak
+            dan remaja belajar catur secara bertahap, mulai dari dasar, taktik, strategi, endgame, hingga persiapan turnamen.
+          </p>
+        </div>
+        <div class="pillar-grid">
+          <article class="info-card">
+            <span class="card-icon">♙</span>
+            <h3>Berpikir Satu Langkah Lebih Baik</h3>
+            <p>Latihan diarahkan untuk membangun kebiasaan membaca posisi, menghitung variasi, dan membuat keputusan matang.</p>
+          </article>
+          <article class="info-card">
+            <span class="card-icon">♜</span>
+            <h3>Disiplin dalam Latihan</h3>
+            <p>Setiap atlet dibiasakan mengikuti jadwal, mencatat progres, mengulang materi, dan mengevaluasi partai.</p>
+          </article>
+          <article class="info-card">
+            <span class="card-icon">♚</span>
+            <h3>Sportivitas dalam Bertanding</h3>
+            <p>Menang dan kalah menjadi bagian dari proses membangun mental, etika bermain, dan rasa hormat kepada lawan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="program" class="section-pad section-muted">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Program Latihan</p>
+          <h2>Program Latihan</h2>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <div class="program-top">
+              <span>♙</span>
+              <h3>Kelas Pemula</h3>
+            </div>
+            <ul>
+              <li>Aturan dasar catur</li>
+              <li>Gerakan buah catur</li>
+              <li>Skak, skakmat, remis</li>
+              <li>Taktik dasar</li>
+              <li>Etika bermain</li>
+            </ul>
+          </article>
+          <article class="program-card">
+            <div class="program-top">
+              <span>♞</span>
+              <h3>Kelas Menengah</h3>
+            </div>
+            <ul>
+              <li>Opening dasar</li>
+              <li>Taktik kombinasi</li>
+              <li>Strategi middlegame</li>
+              <li>Endgame dasar</li>
+              <li>Analisis partai</li>
+            </ul>
+          </article>
+          <article class="program-card">
+            <div class="program-top">
+              <span>♛</span>
+              <h3>Kelas Prestasi</h3>
+            </div>
+            <ul>
+              <li>Persiapan turnamen</li>
+              <li>Sparring terarah</li>
+              <li>Analisis kelemahan</li>
+              <li>Latihan puzzle</li>
+              <li>Evaluasi rating internal</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ranking" class="section-pad">
+      <div class="container">
+        <div class="section-heading row-heading">
+          <div>
+            <p class="eyebrow">Ranking Internal</p>
+            <h2>Ranking Atlet Junior MAJU CHESS</h2>
+          </div>
+          <div class="ranking-controls">
+            <label>
+              <span>Cari pemain</span>
+              <input type="search" id="searchPlayer" placeholder="Nama pemain">
+            </label>
+            <label>
+              <span>Kategori</span>
+              <select id="categoryFilter">
+                <option value="Semua">Semua</option>
+                <option value="Pemula">Pemula</option>
+                <option value="Menengah">Menengah</option>
+                <option value="Prestasi">Prestasi</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Nama</th>
+                <th>Umur</th>
+                <th>Sekolah</th>
+                <th>Kategori</th>
+                <th>Rating</th>
+                <th>Total Main</th>
+                <th>Menang</th>
+                <th>Remis</th>
+                <th>Kalah</th>
+                <th>Win Rate</th>
+                <th>Perubahan Rating</th>
+              </tr>
+            </thead>
+            <tbody id="rankingBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="atlet" class="section-pad section-muted">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Profil Atlet</p>
+          <h2>Profil Atlet</h2>
+        </div>
+        <div id="playersGrid" class="players-grid"></div>
+        <div id="playerHistoryPanel" class="history-panel hidden">
+          <div class="history-head">
+            <div>
+              <p class="eyebrow">Riwayat Game</p>
+              <h3 id="historyTitle">Riwayat Game</h3>
+            </div>
+            <button class="btn btn-small" type="button" id="closeHistory">Tutup</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tanggal</th>
+                  <th>Putih</th>
+                  <th>Hitam</th>
+                  <th>Hasil</th>
+                  <th>Perubahan Putih</th>
+                  <th>Perubahan Hitam</th>
+                  <th>Keterangan</th>
+                </tr>
+              </thead>
+              <tbody id="historyBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="game" class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Partai Terbaru</p>
+          <h2>Game yang Dimainkan</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tanggal</th>
+                <th>Putih</th>
+                <th>Rating Putih Sebelum</th>
+                <th>Hitam</th>
+                <th>Rating Hitam Sebelum</th>
+                <th>Hasil</th>
+                <th>Perubahan Rating Putih</th>
+                <th>Perubahan Rating Hitam</th>
+                <th>Keterangan</th>
+              </tr>
+            </thead>
+            <tbody id="matchesBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="rating-system" class="section-pad section-muted">
+      <div class="container rating-layout">
+        <div>
+          <div class="section-heading align-left">
+            <p class="eyebrow">Rating System</p>
+            <h2>Sistem Rating Internal MAJU CHESS</h2>
+            <p>
+              Rating MAJU CHESS adalah sistem penilaian internal klub. Sistem ini terinspirasi dari konsep rating FIDE/Elo,
+              tetapi bukan rating resmi FIDE. Rating ini digunakan untuk memantau perkembangan atlet junior di lingkungan klub.
+            </p>
+          </div>
+          <div class="formula-box">
+            <p><strong>Expected Score</strong> = 1 / (1 + 10 ^ ((Rating Lawan - Rating Pemain) / 400))</p>
+            <p><strong>Rating Baru</strong> = Rating Lama + K x (Skor Aktual - Expected Score)</p>
+          </div>
+          <div class="score-grid">
+            <div>
+              <h3>Skor Aktual</h3>
+              <ul>
+                <li>Menang = 1</li>
+                <li>Remis = 0.5</li>
+                <li>Kalah = 0</li>
+              </ul>
+            </div>
+            <div>
+              <h3>K-Factor Internal</h3>
+              <ul>
+                <li>K = 40 jika total game pemain kurang dari 30</li>
+                <li>K = 30 jika rating pemain di bawah 1600</li>
+                <li>K = 20 jika rating pemain 1600 sampai 1999</li>
+                <li>K = 10 jika rating pemain 2000 ke atas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <form id="ratingSimulator" class="tool-card">
+          <h3>Simulasi Rating</h3>
+          <label>
+            <span>Rating pemain</span>
+            <input type="number" id="simPlayerRating" min="100" value="1500" required>
+          </label>
+          <label>
+            <span>Rating lawan</span>
+            <input type="number" id="simOpponentRating" min="100" value="1500" required>
+          </label>
+          <label>
+            <span>Hasil</span>
+            <select id="simResult">
+              <option value="1">Menang</option>
+              <option value="0.5">Remis</option>
+              <option value="0">Kalah</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Hitung</button>
+          <div id="simulationOutput" class="result-box" aria-live="polite">
+            Masukkan rating dan pilih hasil.
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="jadwal" class="section-pad">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Jadwal Latihan</p>
+          <h2>Jadwal Latihan</h2>
+        </div>
+        <div class="schedule-card">
+          <div>
+            <span>Hari</span>
+            <strong>Sabtu / Minggu</strong>
+          </div>
+          <div>
+            <span>Waktu</span>
+            <strong>09.00 - 12.00 WITA</strong>
+          </div>
+          <div>
+            <span>Lokasi</span>
+            <strong>Makassar</strong>
+          </div>
+          <div>
+            <span>Catatan</span>
+            <strong>Jadwal dapat berubah mengikuti kegiatan klub</strong>
+          </div>
+          <a class="btn btn-primary" href="https://wa.me/6281142211188?text=Halo%20MAJU%20CHESS%2C%20saya%20ingin%20konfirmasi%20jadwal%20latihan." target="_blank" rel="noopener">Konfirmasi Jadwal via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="section-pad section-muted">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Galeri</p>
+          <h2>Galeri Kegiatan</h2>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-tile"><span>♙</span><strong>Latihan Rutin</strong></article>
+          <article class="gallery-tile"><span>♞</span><strong>Sparring Internal</strong></article>
+          <article class="gallery-tile"><span>♜</span><strong>Turnamen Junior</strong></article>
+          <article class="gallery-tile"><span>♝</span><strong>Pembinaan Atlet</strong></article>
+          <article class="gallery-tile"><span>♛</span><strong>Analisis Partai</strong></article>
+          <article class="gallery-tile"><span>♚</span><strong>Kelas Pemula</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section-pad contact-section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Kontak dan Pendaftaran</p>
+          <h2>Bergabung dengan MAJU CHESS</h2>
+          <p>
+            Ingin anak Anda belajar catur dengan lebih terarah? Bergabung bersama MAJU CHESS dan mulai perjalanan menjadi
+            atlet catur junior yang disiplin, fokus, dan berprestasi.
+          </p>
+          <a class="btn btn-primary" href="https://wa.me/6281142211188?text=Halo%20MAJU%20CHESS%2C%20saya%20ingin%20mendaftar%20atau%20bertanya%20tentang%20klub%20catur%20junior." target="_blank" rel="noopener">WhatsApp 081142211188</a>
+        </div>
+        <div class="contact-list">
+          <div><span>Lokasi</span><strong>Makassar</strong></div>
+          <div><span>Fokus</span><strong>Atlet Junior</strong></div>
+          <div><span>Program</span><strong>Pemula, Menengah, Prestasi</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admin" class="section-pad section-muted">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Admin</p>
+          <h2>Admin Panel MAJU CHESS</h2>
+          <p>
+            Mode admin versi GitHub Pages hanya pembatas sederhana. Untuk sistem login yang benar-benar aman, dibutuhkan backend dan database.
+          </p>
+        </div>
+
+        <div id="adminLogin" class="admin-login">
+          <label>
+            <span>Password admin</span>
+            <input type="password" id="adminPassword" placeholder="Masukkan password">
+          </label>
+          <button class="btn btn-primary" type="button" id="adminLoginBtn">Masuk Admin</button>
+          <p id="adminMessage" class="form-message" aria-live="polite"></p>
+        </div>
+
+        <div id="adminPanel" class="admin-panel hidden">
+          <div class="admin-actions">
+            <button class="btn btn-small" type="button" id="exportPlayers">Export players.json</button>
+            <button class="btn btn-small" type="button" id="exportMatches">Export matches.json</button>
+            <button class="btn btn-small" type="button" id="exportBackup">Export Backup Lengkap</button>
+            <label class="file-button">
+              <input type="file" id="importBackup" accept="application/json">
+              <span>Import Backup JSON</span>
+            </label>
+            <button class="btn btn-danger btn-small" type="button" id="resetData">Reset ke Data Awal</button>
+          </div>
+
+          <div class="admin-grid">
+            <form id="addPlayerForm" class="tool-card">
+              <h3>Tambah Pemain</h3>
+              <label><span>Nama</span><input type="text" id="newName" required></label>
+              <label><span>Umur</span><input type="number" id="newAge" min="4" max="20" required></label>
+              <label><span>Sekolah</span><input type="text" id="newSchool" required></label>
+              <label>
+                <span>Kategori</span>
+                <select id="newCategory">
+                  <option value="Pemula">Pemula</option>
+                  <option value="Menengah">Menengah</option>
+                  <option value="Prestasi">Prestasi</option>
+                </select>
+              </label>
+              <label><span>Rating awal</span><input type="number" id="newRating" min="100" value="1000" required></label>
+              <label><span>Rating tertinggi</span><input type="number" id="newHighestRating" min="100" value="1000" required></label>
+              <button class="btn btn-primary" type="submit">Tambah Pemain</button>
+            </form>
+
+            <form id="matchForm" class="tool-card">
+              <h3>Input Hasil Pertandingan</h3>
+              <label><span>Tanggal pertandingan</span><input type="date" id="matchDate" required></label>
+              <label><span>Pemain putih</span><select id="whitePlayer" required></select></label>
+              <label><span>Pemain hitam</span><select id="blackPlayer" required></select></label>
+              <label>
+                <span>Hasil</span>
+                <select id="matchResult">
+                  <option value="1-0">1-0</option>
+                  <option value="0-1">0-1</option>
+                  <option value="1/2-1/2">1/2-1/2</option>
+                </select>
+              </label>
+              <label><span>Keterangan</span><input type="text" id="matchNote" placeholder="Sparring internal"></label>
+              <button class="btn btn-primary" type="submit">Simpan Pertandingan</button>
+            </form>
+          </div>
+
+          <form id="editPlayerForm" class="tool-card edit-form hidden">
+            <h3>Edit Pemain</h3>
+            <input type="hidden" id="editId">
+            <div class="form-grid">
+              <label><span>Nama</span><input type="text" id="editName" required></label>
+              <label><span>Umur</span><input type="number" id="editAge" min="4" max="20" required></label>
+              <label><span>Sekolah</span><input type="text" id="editSchool" required></label>
+              <label>
+                <span>Kategori</span>
+                <select id="editCategory">
+                  <option value="Pemula">Pemula</option>
+                  <option value="Menengah">Menengah</option>
+                  <option value="Prestasi">Prestasi</option>
+                </select>
+              </label>
+              <label><span>Rating</span><input type="number" id="editRating" min="100" required></label>
+              <label><span>Rating tertinggi</span><input type="number" id="editHighestRating" min="100" required></label>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Simpan Perubahan</button>
+              <button class="btn btn-small" type="button" id="cancelEdit">Batal</button>
+            </div>
+          </form>
+
+          <div class="table-wrap admin-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nama</th>
+                  <th>Umur</th>
+                  <th>Sekolah</th>
+                  <th>Kategori</th>
+                  <th>Rating</th>
+                  <th>Rating Tertinggi</th>
+                  <th>Total Game</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="adminPlayersBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <strong>♟ MAJU CHESS</strong>
+      <span>Rating internal klub, bukan rating resmi FIDE.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
